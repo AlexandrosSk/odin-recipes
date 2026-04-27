@@ -1,0 +1,1 @@
+This is going to be a project set up with the help of the odin project curriculum.
